@@ -221,3 +221,14 @@ api-key-encryption/
 
 #Ignore vscode AI rules
 .github/instructions/codacy.instructions.md
+
+**/chat-exports/
+**/chat_exports/
+**/chat-transcripts/
+**/conversation-exports/
+**/conversation-logs/
+**/.claude/projects/
+**/.claude/debug/
+**/.claude/session-env/
+**/.claude/history.jsonl
+**/.claude/settings.local.json
